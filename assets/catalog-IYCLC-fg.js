@@ -1,0 +1,1 @@
+import{t as e}from"./catalog-DoVilqX3.js";import{G as t,H as n,K as r,U as i,V as a,W as o,q as s}from"./index-BwYaVE5O.js";try{a.value||a.update(e)}catch{}export{a as catalog,n as catalogData,i as equipment,o as gear,t as library,r as muscles,s as normalize};
